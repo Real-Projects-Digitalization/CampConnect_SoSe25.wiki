@@ -34,7 +34,10 @@
 
 # 💡 3. IDEATION & STRATEGY
 - Value Proposition  
-- Opportunity Mapping  
+- Opportunity Brainstorming
+
+https://miro.com/welcomeonboard/dXQyR2NadDdFQzNqNEpJdTZJUG91MVVTUUVkc2hKRzBhWmZlYXFtV1pPYUFzemQwbkwyVVFmZGs3NmRjWVcrYWxDZ3lNNDdYNzUva3IydFpIOGJSQ3RJbGNTVHpuZStadVErV1JMeXF1eXg4VEE1cDlBQXFNQkoza3JkdXNhZGV3VHhHVHd5UWtSM1BidUtUYmxycDRnPT0hdjE=?share_link_id=459930513025
+  
 - Idea Generation  
 - Design & UserExperience
 
