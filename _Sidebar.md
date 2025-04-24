@@ -19,6 +19,14 @@
 
 [Interview für Campingplatzbetreiber.pdf](https://github.com/user-attachments/files/19682135/Interview.fur.Campingplatzbetreiber.pdf)
 
+-Conducted Interviews
+
+[Interview_1&2.pdf](https://github.com/user-attachments/files/19886157/Interview_1.2.pdf)
+[Interview_3.pdf](https://github.com/user-attachments/files/19886159/Interview_3.pdf)
+[Interview_4.pdf](https://github.com/user-attachments/files/19886161/Interview_4.pdf)
+[Interview_5.pdf](https://github.com/user-attachments/files/19886160/Interview_5.pdf)
+
+
 - Summary of Findings  
 
 # 💡 3. IDEATION & STRATEGY
