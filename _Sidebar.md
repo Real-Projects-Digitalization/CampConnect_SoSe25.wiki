@@ -1,4 +1,4 @@
-# 🚀 WELCOME TO THE CAMPCONNECT!
+# 🚀 WELCOME TO CAMPCONNECT!
 
 # 📍 1. KICKOFF & TEAM SETUP
 - Team Introduction  
