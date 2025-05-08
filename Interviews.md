@@ -44,7 +44,48 @@ The interviews were carried out by us, a team of students, and included a total 
 
 
 ## Fragebogen für die Betreibern
+**1. Zur Person**
+* Dürfen wir kurz etwas zu Ihrer Person erfahren?
+* Wie alt sind Sie?
+* Wie lange betreiben Sie bereits diesen Campingplatz?
 
+**2. Herausforderungen im Alltag**
+* Was sind die größten Herausforderungen, die Ihnen im täglichen Betrieb begegnen? (z. B. Verwaltungsaufwand, Kommunikation, Personal, technische Probleme, etc.)
+
+**3. Buchungsprozess**
+* Wie läuft der Buchungsprozess aktuell bei Ihnen ab?
+* Nutzen Sie digitale Tools (welche?) oder läuft vieles noch telefonisch oder per EMail?
+* Was läuft gut, was läuft schlecht?
+* (Wie gehen Sie mit Stornierungen um?)
+
+**4. Kommunikation mit Gästen**
+* Wie kommunizieren Sie mit Ihren Gästen vor, während und nach dem Aufenthalt?
+* Gibt es häufig Rückfragen oder Missverständnisse?
+
+**5. Gästeinformationen vor Anreise**
+* Welche Informationen benötigen Sie von Ihren Gästen vor der Anreise?
+* Wie holen Sie diese derzeit ein?
+
+**6. Hochsaison und Auslastung**
+* Gibt es Zeiten im Jahr, in denen Sie besonders viele Buchungen oder Anfragen erhalten?
+* Wie gehen Sie mit diesem Ansturm um?
+
+**7. Probleme bei Buchung oder Check-in**
+* Gab es schon mal Probleme bei der Buchung/Reservierung oder beim Einchecken?
+* Was ist dabei passiert?
+
+**8. Einstellung zur Digitalisierung**
+* Wie stehen Sie generell zur Digitalisierung Ihres Campingplatzes?
+* Gibt es Vorbehalte oder auch konkrete Wünsche?
+
+**9. Mitwirkung an Entwicklung**
+* Wären Sie grundsätzlich offen, bei der Entwicklung oder beim Testen einer neuen
+Lösung mitzuwirken?
+* Zum Beispiel durch Feedback oder das Testen von Prototypen?
+
+10. Offene Frage
+* Gibt es etwas, das wir noch wissen sollten?
+* Haben Sie weitere Anregungen, Wünsche oder Erfahrungen, die Sie mit uns teilen möchten?
 
 ### Interviews mit Betreibern
 
