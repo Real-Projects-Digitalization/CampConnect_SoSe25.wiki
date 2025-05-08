@@ -9,3 +9,5 @@ The interviews were carried out by us, a team of students, and included a total 
 ### Interviews mit Nutzern
 
 ### Interviews mit Betreibern
+
+[Miro Board](asdjifhiouadshfiuashfiuashf.asfipornhu)
