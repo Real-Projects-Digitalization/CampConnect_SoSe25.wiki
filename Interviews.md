@@ -16,7 +16,7 @@ The interviews were carried out by us, a team of students, and included a total 
 * Wie entscheidest du, ob ein Campingplatz für dich geeignet ist?
 * Worauf achtest du besonders?
 
-**4. Probleme beim Buchung oder Check-in **
+**4. Probleme beim Buchung oder Check-in**
 * Gab es schon mal Probleme bei der Buchung/Reservierung oder beim Einchecken?
 * Was ist dabei passiert?
 
