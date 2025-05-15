@@ -1,0 +1,20 @@
+Willkommen zur Kickoff-Dokumentation unseres Projekts **CampConnect**!  
+
+Hier findest du eine Übersicht zum Projektstart, Teamstruktur und Rollenverteilung.
+
+**Teamübersicht: **
+
+| Amelie Düßel        | Business Administration     | Finance, Design, Wiki,                      | 15751422
+
+| Sandra Michalowski  | Business Administration,    | Marketing, Analyst, Finance, Persona        | 05071422
+
+| Lam Ngyuen          | Industrial Engineering      | Camping Consultant, Engineer, Figma         | 23555320
+
+| Marvin Schilcher    | Business Informatics        | Sales, Figma                                | 33087622
+
+| Maximilian Krebs    | Industrial Engineering      | Software Engineer, Figma, Persona           | 04605822
+
+
+**Team Canvas **
+
+[Team.Canvas.1.0 (1).pdf](https://github.com/user-attachments/files/20230164/Team.Canvas.1.0.1.pdf)
