@@ -5,7 +5,7 @@
 
 ## Specific target group
 
-![https://de.statista.com/statistik/daten/studie/748314/umfrage/camping-urlauber-in-deutschland-nach-alter/](Camping-Urlauber Altersvergleich)
+![Alterstruktur Campin](https://github.com/user-attachments/assets/e407b8b2-9634-4c4f-8065-10eb47aaace2)
 
 ## Value Proposition Canvas
 
