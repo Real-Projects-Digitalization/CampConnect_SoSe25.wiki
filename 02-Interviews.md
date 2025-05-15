@@ -91,3 +91,15 @@ Lösung mitzuwirken?
 ### Interviews mit Betreibern
 [Interviews Campingplatzbetreiber.docx](https://github.com/user-attachments/files/20106503/Interviews.Campingplatzbetreiber.docx)
 
+
+
+## AI-supported opinion poll
+
+To complement and validate our interview findings, we conducted a qualitative opinion analysis using AI (ChatGPT).
+We simulated typical perspectives of both campers and campground operators, and cross-checked them with current trends in the camping industry.
+
+You can find the full summary of results here: 
+
+[meinungsbild_camping_app.docx](https://github.com/user-attachments/files/20230563/meinungsbild_camping_app.docx)
+
+
