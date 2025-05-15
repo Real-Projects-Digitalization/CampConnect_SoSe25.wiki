@@ -2,7 +2,7 @@ Willkommen zur Kickoff-Dokumentation unseres Projekts **CampConnect**!
 
 Hier findest du eine Übersicht zum Projektstart, Teamstruktur und Rollenverteilung.
 
-****Teamübersicht: ****
+**Teamübersicht:**
 
 | Amelie Düßel        | Business Administration     | Finance, Design, Wiki,                      | 15751422
 
@@ -15,6 +15,6 @@ Hier findest du eine Übersicht zum Projektstart, Teamstruktur und Rollenverteil
 | Maximilian Krebs    | Industrial Engineering      | Software Engineer, Figma, Persona           | 04605822
 
 
-****Team Canvas ****
+**Team Canvas:**
 
 [Team.Canvas.1.0 (1).pdf](https://github.com/user-attachments/files/20230164/Team.Canvas.1.0.1.pdf)
