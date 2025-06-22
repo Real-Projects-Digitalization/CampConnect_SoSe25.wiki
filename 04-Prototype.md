@@ -8,7 +8,7 @@ https://github.com/user-attachments/assets/a15dedf8-1fef-4b6c-9937-546c70fa9e71
 
 
 
-Anleitung und Test-Szenario zur Camping-App
+# Anleitung und Test-Szenario zur Camping-App
 Hier sind die Zugangsdaten für den Test:
 •	Benutzer: [CampConnect@mail.com](mailto:CampConnect@mail.com)
 •	Passwort: Camping!
