@@ -39,11 +39,13 @@ Aktuell sind 7 Campingplätze in der App verfügbar:
 7.	Strandcamping Waging
 •	Adresse: a. See 1, 83329 Waging am See, Germany
 •	Stadt: Waging am See
+
 ## Erweiterte Suche & Detailansicht
 Für eine detailliertere Suche können Sie oben rechts auf den Filter-Button klicken. Dort öffnet sich eine erweiterte Suchmaske mit folgenden Kategorien:
-•	Preis: Dient als Maximalwert. Ergebnisse werden erst angezeigt, sobald ein Wert eingegeben wird.
-•	Standort: Hier kann gezielt nach einer Stadt gesucht werden.
-•	Eigenschaften: Ermöglicht die Suche nach vorgefertigten Stichwörtern.
+* Preis: Dient als Maximalwert. Ergebnisse werden erst angezeigt, sobald ein Wert eingegeben wird.
+* Standort: Hier kann gezielt nach einer Stadt gesucht werden.
+* Eigenschaften: Ermöglicht die Suche nach vorgefertigten Stichwörtern.
+
 Wenn Sie auf eines der Angebote klicken, gelangen Sie zur Detailansicht. Dort sehen Sie ein Bild der aktuellen Lokation, wobei zukünftig eine Bildergalerie eingefügt wird. Direkt unter dem Bild wird die Anzahl der verfügbaren Stellplätze angezeigt. Darunter finden Sie auf den ersten Blick vier Hauptkategorien: Stromanschluss, Sanitäranlagen, WLAN und Tierfreundlichkeit.
 Weiter unten folgt ein ausführlicher Text zur gesamten Ausstattung des Platzes. Im Anschluss werden die aktuell verfügbaren Stellplätze mit ihren Namen oder Nummern aufgelistet. Zukünftig könnte hier eine Karte der Anlage angezeigt werden, auf der die Lage des jeweiligen Stellplatzes markiert ist. Am Ende der Seite finden Sie Kommentare von früheren Besuchern.
 ## Buchungsprozess
