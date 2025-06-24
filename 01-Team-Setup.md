@@ -12,7 +12,7 @@ Hier findest du eine Übersicht zum Projektstart, Teamstruktur und Rollenverteil
 
 | Marvin Schilcher    | Business Informatics        | Sales, Figma                                | 33087622
 
-| Maximilian Krebs    | Industrial Engineering      | Software Engineer, Figma, Persona           | 04605822
+| Maximilian Krebs    | Industrial Engineering      | CEO; Software Engineer, Figma, Persona           | 04605822
 
 
 ## **Team Canvas:**
