@@ -2,7 +2,7 @@
 To gain a realistic understanding of everyday camping experiences and the challenges that come with them, we conducted a series of qualitative interviews. Our goal was to collect authentic perspectives and first-hand insights from people directly involved.
 The interviews were carried out by us, a team of students, and included a total of five campers and three campsite operators. They form a key part of our research and help us better understand the needs and conditions of our target groups.
 
-## Fragebogen für die Nutzer
+## Questionnaire for users
 **1. Zur Person**
 * Magst du uns kurz etwas über dich erzählen?
 * Wie alt bist du?
@@ -40,11 +40,11 @@ The interviews were carried out by us, a team of students, and included a total 
 * Wie würdest du es finden, wenn es eine App gäbe, die die Suche und Buchung von geeigneten Plätzen erleichtert – ähnlich wie bei Booking oder AirBnB?
 
 
-### Interviews mit Nutzern
+### Interviews with users
 [Interviews Camper.docx](https://github.com/user-attachments/files/20106494/Interviews.Camper.docx)
 
 
-## Fragebogen für die Betreibern
+## Questionnaire for the operators
 **1. Zur Person**
 * Dürfen wir kurz etwas zu Ihrer Person erfahren?
 * Wie alt sind Sie?
@@ -88,7 +88,7 @@ Lösung mitzuwirken?
 * Gibt es etwas, das wir noch wissen sollten?
 * Haben Sie weitere Anregungen, Wünsche oder Erfahrungen, die Sie mit uns teilen möchten?
 
-### Interviews mit Betreibern
+### Interviews with the operators
 [Interviews Campingplatzbetreiber.docx](https://github.com/user-attachments/files/20106503/Interviews.Campingplatzbetreiber.docx)
 
 
