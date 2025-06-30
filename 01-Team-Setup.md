@@ -2,7 +2,7 @@ Welcome to the kickoff documentation of our project **CampConnect**!
 
 Here you’ll find an overview of the project launch, team structure, and role distribution.
 
-# **Teamübersicht**
+# **Team Overview**
 
 | Amelie Düßel        | Business Administration     | Finance, Design, Wiki,                      | 15751422
 
