@@ -2,34 +2,35 @@
 
 https://github.com/user-attachments/assets/752eccb0-eda5-48d1-aa5e-517b494a8431
 
-# 🛠️ App-Funktionalitäten im Überblick
+# 🛠️ Overview of App Features
 ## 🔐 Log-In
-- Anmeldung oder Registrierung wie bei jeder gängigen App
+- Standard login or registration process, just like any typical app.
 ## 🏠 Home
-- Anzeige erster Campingplätze in der Nähe des aktuellen Standorts
-- Oben rechts: Filter „Heute frei“ zur Anzeige aller heute verfügbaren Plätze
-- Unten: Bereiche „Entdecken“ und „Meine Reisen“ mit gebuchten Reisen
-- Im Bereich „Account“ finden sich die üblichen Einstellungen
-## 🔎 Suchmaske
-- Möglichkeit, gezielt nach Orten zu suchen (z. B. „Tegernsee“)
-## 📊 Nach der Suche
-- Nutzung von Filteroptionen (z. B. Tierfreundlichkeit, WLAN-Verfügbarkeit)
-- Kategorien und relevante Infos direkt sichtbar
-## 🧾 Buchung
-- Direktbuchung des ausgewählten Campingplatzes möglich
-## 🧭 Entdecken-Modus
-- Ideal für unentschlossene Nutzer:innen
-- Interaktive Karte mit Farbcodierung:
-- 🟩 Grün = verfügbar
-- 🟥 Rot = nicht verfügbar
-- Beispielhafte Auswahl eines Platzes in den Alpen
-- Auch hier ist eine direkte Buchung möglich
-## ⚙️ Buchungsfilter
-- Eingabe der Personenanzahl
-- Auswahl der Stellplatzgröße (besonders wichtig)
-- Danach:
-- Kostenpflichtig buchen
-- Weiterleitung zur Zahlung (z. B. PayPal oder andere Methoden)
-
+- Displays nearby campsites based on the user's current location.
+- Top right: “Available Today” filter, showing only spots that are free for the day.
+- Bottom section includes:
+- “Discover” area (explained further below)
+- “My Trips” section listing all booked stays
+- “Account” section with general settings and account info
+## 🔎 Search Field
+- Allows targeted searches by location (e.g., “Tegernsee”)
+## 📊 After Searching
+- Access to filter options like pet-friendliness or Wi-Fi availability
+- Categories and relevant information are immediately visible
+## 🧾 Booking
+- Direct booking possible for each selected campsite
+## 🧭 Discover Mode
+- Designed for users who haven’t decided on a destination yet
+- Interactive map with color-coded availability:
+- 🟩 Green = available
+- 🟥 Red = not available
+- Example use case: selecting a campsite in the Alps
+- Direct booking is also available from this view
+## ⚙️ Booking Filters
+- Input for number of people
+- Selection of pitch size (especially important for campers or caravans)
+- Final steps:
+- Confirm booking
+- Redirect to payment (e.g., via PayPal or other supported methods)
 
 # Links to Figma
