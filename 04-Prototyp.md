@@ -1,4 +1,5 @@
 # Figma
 
-https://github.com/user-attachments/assets/e2fa27d6-2b61-48c8-8e7c-8afb0b4bc4db
+https://github.com/user-attachments/assets/752eccb0-eda5-48d1-aa5e-517b494a8431
 
+# Links to Figma
