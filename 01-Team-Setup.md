@@ -17,4 +17,6 @@ Here you’ll find an overview of the project launch, team structure, and role d
 
 ## **Team Canvas**
 
+The following Team Canvas outlines our team structure, shared goals, values, strengths, and areas for development to ensure effective collaboration throughout the CampConnect project.
+
 [Team.Canvas.1.0 (1).pdf](https://github.com/user-attachments/files/20230164/Team.Canvas.1.0.1.pdf)
