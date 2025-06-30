@@ -41,3 +41,48 @@ The Business Model Canvas shows that CampConnect is a scalable, two-sided platfo
 ## Market estimation (PAM,TAM, SOM, SAM)
 
 ## Cost Structure
+**Profit & Loss Explanation**
+
+**Revenue and Cost Planning**
+For revenue planning on the supply side, we assume that each active campsite or pitch on CampConnect generates an average of 7 bookings per month. This is a conservative estimate, especially for small or private providers with only a few available pitches.
+With an average stay of 3.3 nights per booking, this results in around 23 booked nights per month, equating to an occupancy rate of over 75 %.
+The average booking value is estimated at 125 €, and with a 10 % commission model, CampConnect earns 12.54 € per booking.
+With seven bookings per pitch, this leads to a monthly revenue of around 88 € per active pitch for the platform.
+
+**Seasonality and Market Dynamics**
+Booking behavior in the camping sector is highly seasonal, with peak months in July and August.
+This is reflected in our revenue forecast through temporarily increased booking volumes. At the same time, we expect continuous user growth, supported by a combination of targeted marketing and direct outreach (cold acquisition).
+
+**Marketing Strategy**
+To accelerate market entry, CampConnect relies on a multi-layered marketing strategy, including:
+
+Social media advertising (TikTok, Instagram)
+
+Micro-influencer collaborations in the vanlife and camping community
+
+PR and placements on platforms like Google
+
+We have allocated a marketing budget of 20,000 € for the first year, set intentionally high to build visibility early and activate initial users.
+This budget covers both paid media and organic community growth.
+In the second year, the marketing budget is increased to 36,000 €.
+In addition to reaching end customers, these activities are designed to attract private pitch providers and professional campsites, helping CampConnect gradually build brand recognition and attract more supply to the platform.
+
+**Sales & Support**
+
+CampConnect follows a two-tiered sales strategy:
+
+Campsites are directly approached via in-person cold outreach, especially in the early phase. This builds trust and allows for hands-on onboarding support.
+The sales budget is tiered:
+800 € per month for the first 12 months, then gradually increased to 1,000–1,200 € to expand reach and coverage.
+
+Private pitch providers, on the other hand, are not actively acquired, but rather brought in through visibility, social media, and referrals.
+
+The long-term goal is to develop CampConnect into a self-sustaining system – driven by brand awareness, organic signups, and automated onboarding.
+This approach combines personal trust-building with scalable growth.
+
+[PL_2025 CampConnect.xlsx](https://github.com/user-attachments/files/20975750/PL_2025.CampConnect.xlsx)
+
+Our revenue assumptions are based on realistic booking values and observed market behavior.
+The estimated number of bookings per pitch is conservative, providing room for scalable growth.
+The combination of seasonal user dynamics, targeted marketing, and efficient sales execution enables a sustainable market entry and lays the foundation for organic growth in the second year.
+
