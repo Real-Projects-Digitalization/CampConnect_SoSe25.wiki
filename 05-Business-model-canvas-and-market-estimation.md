@@ -40,7 +40,74 @@ The Business Model Canvas shows that CampConnect is a scalable, two-sided platfo
 
 ## Market estimation (PAM,TAM, SOM, SAM)
 
+**B2C Camper Side**
 
+
+![BtC](https://github.com/user-attachments/assets/5341154b-2eba-473f-b038-b35cbbcd60b3)
+
+
+
+PAM:
+In Germany, approximately 13 million people express general interest in camping, even if they do not camp regularly.
+
+TAM:
+The TAM includes those who actively or occasionally go camping. According to Statista, this is around 10.7 million people, contributing to a total annual market volume of 904 million euros (from taxable camping overnight stays in Germany).
+This results in an average market value of 84.49 € per person per year.
+Note: This is the overall market volume, not CampConnect’s direct revenue.
+
+SAM:
+We focus on the digitally-affine user group aged 20–40, who frequently use mobile applications.
+Based on market research and data analysis, we estimate this group to include around 2.56 million people.
+This corresponds to a serviceable market volume of approx. 197 million euros per year.
+
+SOM:
+Through competitive analysis, we estimate that 48 % of the digital camping market is already covered by existing platforms (e.g. Park4Night, PiNCAMP).
+We project that CampConnect can activate 5 % of the remaining potential, equaling approx. 66,600 users and an annual obtainable volume of ~5.1 million euros.
+
+We recognize that this number is unlikely to be reached in the first year, but it serves as a strategic target over 1–2 years.
+Some users may switch from competitors once CampConnect is more established.
+
+To support our go-to-market efforts, we plan a targeted marketing campaign including social media advertising (Instagram, TikTok) and influencer collaborations, with an initial marketing budget of 20,000 €.
+This investment is intentionally high to build brand awareness and reach during the early phase.
+
+**B2B Provider Side**
+
+![BtB](https://github.com/user-attachments/assets/cb8f0cb0-b913-4581-a36f-ea13c8847a26)
+
+
+PAM:
+The total potential supply side in Germany includes approximately 13,110 providers, including:
+3,100 official campsites
+approx. 10,000 private pitch providers (estimated)
+10 legal wild camping sites (e.g. in nature parks)
+
+TAM:
+The TAM includes all providers who are currently active with overnight offerings – based on competitor and industry data.
+We estimate around 10,735 active providers.
+Note: Many private pitches are already digitally listed, otherwise they would be difficult to identify.
+
+SAM:
+We filter for providers who are digitally accessible and open to digital tools.
+We assume:
+
+60 % of campsites are digitally ready
+30 % of non-listed private providers are open to digital platforms
+Other pitches are already active on competitor platforms
+
+This results in a SAM of approximately 7,745 providers.
+
+SOM:
+We combine the following for our SOM estimation:
+
+Providers not listed on major platforms (e.g. PiNCAMP, Park4Night)
+Providers potentially switching from competitors
+Digitally open, but previously unlisted pitches
+
+We conservatively estimate to activate 5 % of these providers within the first year – which equals around 109 hosts.
+These hosts will be personally supported by the CampConnect sales team throughout the onboarding process to ensure trust and success.
+
+
+ 
 
 ## Cost Structure
 **Profit & Loss Explanation**
