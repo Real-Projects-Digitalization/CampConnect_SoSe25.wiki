@@ -40,6 +40,8 @@ The Business Model Canvas shows that CampConnect is a scalable, two-sided platfo
 
 ## Market estimation (PAM,TAM, SOM, SAM)
 
+
+
 ## Cost Structure
 **Profit & Loss Explanation**
 
