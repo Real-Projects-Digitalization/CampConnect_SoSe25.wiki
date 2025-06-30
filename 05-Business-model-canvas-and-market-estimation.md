@@ -106,9 +106,9 @@ Digitally open, but previously unlisted pitches
 We conservatively estimate to activate 5 % of these providers within the first year – which equals around 109 hosts.
 These hosts will be personally supported by the CampConnect sales team throughout the onboarding process to ensure trust and success.
 
+[Market size estimation (2) (1).xlsx](https://github.com/user-attachments/files/20979378/Market.size.estimation.2.1.xlsx)
 
  
-
 ## Cost Structure
 **Profit & Loss Explanation**
 
