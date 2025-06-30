@@ -46,6 +46,9 @@ The Business Model Canvas shows that CampConnect is a scalable, two-sided platfo
 ![BtC](https://github.com/user-attachments/assets/5341154b-2eba-473f-b038-b35cbbcd60b3)
 
 
+![BtC Volume](https://github.com/user-attachments/assets/e3acd178-5e7b-4c1f-a45d-78d9ab299128)
+
+
 
 PAM:
 In Germany, approximately 13 million people express general interest in camping, even if they do not camp regularly.
