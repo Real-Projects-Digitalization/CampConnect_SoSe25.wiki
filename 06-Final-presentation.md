@@ -1,3 +1,13 @@
+# Final pitch desk 
+
+This file contains the final pitch presentation for the CampConnect project. It covers the key elements of our concept. 
+
+
+[CampConnect_final .pptx](https://github.com/user-attachments/files/20979611/CampConnect_final.pptx)
+
+
+
+
 https://github.com/user-attachments/assets/36638936-8ecf-4350-91c4-bc8e15c6d83d
 
 Anleitung und Test-Szenario zur Camping-App
