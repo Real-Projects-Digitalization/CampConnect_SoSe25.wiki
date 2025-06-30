@@ -8,94 +8,100 @@ https://github.com/user-attachments/assets/a15dedf8-1fef-4b6c-9937-546c70fa9e71
 
 
 
-# Anleitung und Test-Szenario zur Camping-App
-Hier sind die Zugangsdaten für den Test:
+# Guide and test scenario for the CampConnect App
+Here are the login details for the test:
 
-Benutzer: [CampConnect@mail.com](mailto:CampConnect@mail.com)
+User: [CampConnect@mail.com]
 
-Passwort: Camping!
+Password: Camping!
 
-## Startseite (Home)
-Nach dem Login befinden Sie sich auf der Startseite. Hier finden Sie einen Schnellfilter, mit dem Sie nach dem Namen eines Campingplatzes, einem Maximalpreis oder einem Stadtnamen suchen können.
-Aktuell sind 7 Campingplätze in der App verfügbar:
+## Home (Startseite)
+After logging in, you will find yourself on the homepage. Here you will find a quick filter with which you can search for the name of a campsite, a maximum price or a city name.
+There are currently 7 campsites available in the app:
 1.	Campingplatz Alpenblick
-•	Adresse: Alpenstraße, 83734 Hausham, Germany
-•	Stadt: Hausham
+•	Address: Alpenstraße, 83734 Hausham, Germany
+•	City: Hausham
 2.	Campingplatz Schliersee
-•	Adresse: Westerbergstraße 27, 83727 Schliersee, Germany
-•	Stadt: Schliersee
+•	Address: Westerbergstraße 27, 83727 Schliersee, Germany
+•	City: Schliersee
 3.	Waldcamp Tegernsee
-•	Adresse: Waldweg 8, 83703 Gmund am Tegernsee, Germany
-•	Stadt: Gmund am Tegernsee
+•	Address: Waldweg 8, 83703 Gmund am Tegernsee, Germany
+•	City: Gmund am Tegernsee
 4.	Camp am Wank
-•	Adresse: Parkplatz, Wankbahnstraße 2, 82467 Garmisch-Partenkirchen, Germany
-•	Stadt: Garmisch-Partenkirchen
+•	Adress: Parkplatz, Wankbahnstraße 2, 82467 Garmisch-Partenkirchen, Germany
+•	City: Garmisch-Partenkirchen
 5.	Naturcamp Chiemsee
-•	Adresse: Chiemseestraße 10, 83233 Bernau am Chiemsee, Germany
-•	Stadt: Bernau am Chiemsee
+•	Address: Chiemseestraße 10, 83233 Bernau am Chiemsee, Germany
+•	City: Bernau am Chiemsee
 6.	Campingplatz Sonnenwald
-•	Adresse: Aschheim, 85609 Aschheim, Germany
-•	Stadt: Aschheim
+•	Address: Aschheim, 85609 Aschheim, Germany
+•	City: Aschheim
 7.	Strandcamping Waging
-•	Adresse: a. See 1, 83329 Waging am See, Germany
-•	Stadt: Waging am See
+•	Address: a. See 1, 83329 Waging am See, Germany
+•	City: Waging am See
 
-## Erweiterte Suche & Detailansicht
-Für eine detailliertere Suche können Sie oben rechts auf den Filter-Button klicken. Dort öffnet sich eine erweiterte Suchmaske mit folgenden Kategorien:
-* Preis: Dient als Maximalwert. Ergebnisse werden erst angezeigt, sobald ein Wert eingegeben wird.
-* Standort: Hier kann gezielt nach einer Stadt gesucht werden.
-* Eigenschaften: Ermöglicht die Suche nach vorgefertigten Stichwörtern.
+## Advanced search & detailed view
+For a more detailed search, you can click on the filter button at the top right. This will open an extended search mask with the following categories:
+* Price: Serves as a maximum value. Results are only displayed as soon as a value is entered.
+* Location: Here you can search specifically for a city.
+* Properties: Allows you to search for predefined keywords.
 
-Wenn Sie auf eines der Angebote klicken, gelangen Sie zur Detailansicht. Dort sehen Sie ein Bild der aktuellen Lokation, wobei zukünftig eine Bildergalerie eingefügt wird. Direkt unter dem Bild wird die Anzahl der verfügbaren Stellplätze angezeigt. Darunter finden Sie auf den ersten Blick vier Hauptkategorien: Stromanschluss, Sanitäranlagen, WLAN und Tierfreundlichkeit.
-Weiter unten folgt ein ausführlicher Text zur gesamten Ausstattung des Platzes. Im Anschluss werden die aktuell verfügbaren Stellplätze mit ihren Namen oder Nummern aufgelistet. Zukünftig könnte hier eine Karte der Anlage angezeigt werden, auf der die Lage des jeweiligen Stellplatzes markiert ist. Am Ende der Seite finden Sie Kommentare von früheren Besuchern.
-## Buchungsprozess
-Durch einen Klick auf einen Stellplatz gelangen Sie zum Bezahlvorgang. Hier müssen Sie noch die An- und Abreisedaten eintragen, woraufhin der Gesamtpreis automatisch berechnet wird. Ein Hinweistext informiert darüber, dass eine Buchung für maximal 9 Personen möglich ist. (Diese vereinfachte Lösung wurde für die erste Version gewählt und wird zukünftig noch angepasst.)
-Da keine echte Bankverbindung hinterlegt ist, wird durch den Klick auf „Bezahlen“ die Buchung lediglich in der App bestätigt und unter dem Menüpunkt „Meine Reisen“ gespeichert.
-## Meine Reisen & Bewertungen
-Im Bereich „Meine Reisen“ können Sie Ihre Buchungen einsehen und einen Kommentar zum besuchten Platz für andere Nutzer verfassen. Um einen Kommentar zu veröffentlichen, muss eine Sterne-Bewertung von 1 bis 5 abgegeben werden.
-## Entdecken
-Unter dem Punkt „Entdecken“ können Sie die Campingplätze nach zwei spezifischen Eigenschaften filtern. Diese Methode wurde gewählt, da ein Multi-Dropdown-Menü technisch nicht umsetzbar war. Oben rechts gelangen Sie auch von hier aus zur erweiterten Suchmaske.
-## Profil
-Im Profil haben Sie folgende Möglichkeiten:
-•	Profil bearbeiten: Ändern Sie Ihre persönlichen Daten.
-•	Eigenen Stellplatz anbieten: Diese Funktion dient aktuell nur als Testkonzept, um zu zeigen, wie Privatpersonen zukünftig vielleicht ihre Garage oder einen anderen Platz anbieten könnten.
-•	Ausloggen: Melden Sie sich von Ihrem Konto ab.
+If you click on one of the offers, you will be taken to the detailed view. There you will see a picture of the current location, and a picture gallery will be added in the future. The number of available parking spaces is displayed directly below the image. Below this you will find four main categories at first glance: Electricity connection, Sanitary facilities, WLAN and Animal friendliness.
+Further down is a detailed text on all of the site's facilities. The currently available pitches are then listed with their names or numbers. In future, a map of the site could be displayed here, on which the location of each pitch is marked. At the bottom of the page you will find comments from previous visitors.
+## Booking Process
+By clicking on a camping plot Currently 2 categories are tent and motorhome you will be taken to the payment process. Here you need to enter the arrival and departure dates and the total price will be calculated automatically. A note informs you that a booking for a maximum of 9 people is possible. (This simplified solution was chosen for the first version and will be adapted in the future).
+As no real bank details are stored, clicking on ‘Pay’ simply confirms the booking in the app and saves it under the menu item ‘My trips’.
+## My Travels & Reviews
+In the ‘My trips’ section, you can view your bookings and write a comment about the place you have visited for other users. To publish a comment, you must give a star rating from 1 to 5.
+## Explore
+Under “ Explore” you can filter the campsites according to two specific properties. This method was chosen because a multi-dropdown menu was not technically feasible. You can also access the extended search mask from here at the top right.
+## Profile
+You have the following options in the profile:
+* Edit profile: Change your personal data.
+* Offer your own parking space: This function is currently only used as a test concept to show how private individuals could perhaps offer their garage or another space in the future.
+* Log out: Log out of your account.
+
+# Future and missing implementations
+## 1. Number of people & price logic: Simplified approach due to technical limitations
+Currently, the number of people travelling with you is only displayed via an information text (max. 9 people) instead of via a real input field or a dynamic price calculation.
+
+Reason: Adalo does not allow complex mathematical logic with variable multipliers. An example illustrates the problem:
+If a pitch costs €40 per night and one person is charged with a surcharge (e.g. 9%), you would have to calculate for several people:
+→ €40 × (1 × 1.09) = €43.60
+→ for 5 people = €40 × (5 × 1.09) = €218
+Such calculations cannot currently be reliably realised with Adalo - therefore a fixed price per night was introduced, without automatic adjustment according to the number of people.
+
+## 2. Filtering by date: Not realisable with Adalo logic
+One of the biggest limitations is the lack of an availability check based on date. Although arrival and departure dates can be entered in the app, there is no real check as to whether the parking space is already booked for this period.
+
+Reason: To map such a function, an availability rule would have to be created in the database for each individual day and each parking space. This would be extremely time-consuming and not scalable with Adalo. In addition, there is no real billing system that blocks booked periods - the parking space remains visible and bookable even after "payment".
+
+## 3. Limited filter functions (no multi-dropdown possible)
+The original plan was to have a multi-dropdown menu that would allow users to filter several properties at the same time (e.g. ‘Wi-Fi + pet-friendly + under €30’).
+Current status: Only one criterion can be selected at a time.
+
+Reason: Adalo does not support complex combinations of several filters at the same time. The filter logic is limited to simple OR combinations.
+
+## 4. No real payments possible
+Although the "Pay" button is available, there is currently no connection to a real payment service provider such as PayPal or Stripe.
+
+Reason: At the time of the test, the integration of real payment systems via Adalo was theoretically possible via an API connection, but failed due to several practical hurdles. A full implementation would also have meant processing real payments via the app - an effort that went beyond the current scope of the project.
+
+## 5. Missing site plans
+Currently, only a single, static image of the campsite is displayed in the detailed view of the plots.
+A more sensible solution would be a picture gallery (multi-gallery) in which several views of the campsite are shown. This should also include a clear site map as an image, on which all pitches are clearly labelled - so users could see exactly where their booked pitch is located.
+
+Reason: The idea of integrating a gallery with a site plan only emerged at a later date. Technically, such an extension would be feasible in principle, but a subsequent change at this point would have led to unexpected errors in the app - especially after the test phase had been completed.
+
+## 6. Limited Community functions
+Users can currently submit ratings in the form of stars and comments.
+However, advanced community functions such as photo uploads, responses to reviews or individual user profiles are not currently integrated.
+
+Reason: More complex database logic and additional links would have been necessary to implement these features. In the current development phase, this would have led to instability and potential errors in the app, especially after the test phase had been completed.
 
 
-# Zukünftige und Fehlende Implementierungen der Camping-App
-## 1. Personenanzahl & Preislogik: Vereinfachter Ansatz wegen technischer Grenzen
-Aktuell wird die Anzahl der mitreisenden Personen lediglich über einen Hinweistext (max. 9 Personen) dargestellt, anstatt über ein echtes Eingabefeld oder eine dynamische Preisberechnung.
-
-Grund: Adalo erlaubt keine komplexe mathematische Logik mit variablen Multiplikatoren. Ein Beispiel verdeutlicht das Problem:
-Wenn ein Stellplatz pro Nacht 40 € kostet und eine Person mit einem Aufschlag (z. B. 9 %) berechnet wird, müsste man bei mehreren Personen rechnen:
-→ 40 € × (1 × 1,09) = 43,60 €
-→ bei 5 Personen = 40 € × (5 × 1,09) = 218 €
-Solche Rechnungen sind mit Adalo aktuell nicht zuverlässig umsetzbar – daher wurde ein fixer Preis pro Nacht eingeführt, ohne automatische Anpassung nach Personenzahl.
-
-## 2. Filterung nach Datum: Nicht realisierbar mit Adalo-Logik
-Eine der größten Einschränkungen ist die fehlende Verfügbarkeitsprüfung auf Basis von Datum. Zwar können An- und Abreisedaten in der App eingetragen werden, doch es erfolgt keine echte Prüfung, ob der Stellplatz in diesem Zeitraum bereits gebucht ist.
-
-Grund: Um eine solche Funktion abzubilden, müsste man für jeden einzelnen Tag und jeden Stellplatz eine Verfügbarkeitsregel in der Datenbank anlegen. Das wäre extrem aufwendig und mit Adalo nicht skalierbar umsetzbar. Zudem gibt es kein echtes Abrechnungssystem, das gebuchte Zeiträume blockiert – der Stellplatz bleibt auch nach „Bezahlung“ sichtbar und buchbar.
-
-## 3. Eingeschränkte Filterfunktionen (kein Multi-Dropdown möglich)
-Geplant war ursprünglich ein Multi-Dropdown-Menü, mit dem Nutzer mehrere Eigenschaften gleichzeitig filtern können (z. B. „WLAN + tierfreundlich + unter 30 €“).
-Aktueller Stand: Es kann immer nur ein Kriterium gewählt werden.
-
-Grund: Adalo unterstützt keine komplexen Kombinationen mehrerer Filter gleichzeitig. Die Filterlogik beschränkt sich auf einfache ODER-Verknüpfungen.
-
-## 4. Keine echten Zahlungen möglich
-Auch wenn der Button „Bezahlen“ existiert, führt dieser nicht zu einem echten Zahlungsdienstleister wie PayPal oder Stripe.
-
-Grund: Die Integration von Bezahlsystemen über Adalo war zum Testzeitpunkt nicht zuverlässig möglich. Es fehlten Funktionen wie automatische Preisberechnung, sichere Weiterleitungen und Zahlungsbestätigung. Eine Buchung wird deshalb lediglich als „getätigt“ in der App gespeichert – ohne rechtliche oder finanzielle Verbindlichkeit.
-
-## 5. Fehlende interaktive Karten & Lagepläne
-In der Detailansicht der Stellplätze wird aktuell nur ein statisches Bild des Campingplatzes angezeigt. Eine interaktive Karte mit den genauen Stellplatzpositionen ist nicht enthalten.
-
-Grund: Adalo unterstützt keine dynamischen Karten-Plugins oder eigene Lageplan-Komponenten. Eine spätere Umsetzung wäre denkbar mit einer individuell programmierten Lösung oder durch den Wechsel zu einer Plattform mit Karten-API-Support.
-
-## 6. Eingeschränkte Community-Funktionen
-Zwar können Nutzer Bewertungen mit Sternen abgeben und Kommentare schreiben, aber weiterführende Community-Funktionen wie Foto-Uploads, Antworten auf Rezensionen oder Nutzerprofile fehlen.
-
-Grund: Die Community-Komponenten in Adalo sind funktional stark begrenzt. Eine Erweiterung wäre nur durch externe Tools oder individuelle API-Integrationen möglich.
-
+# Function over façade - an honest development approach
+From the outset, the focus was not on sham solutions or half-finished features, but on integrating only functions that work reliably and stably. The aim was to develop an app that offers users a genuine, well thought-out experience - instead of dazzling them with unfinished prototypes.
+Feedback was sought repeatedly throughout the development process - especially from the team, friends and fellow students. The comments and recommendations of the supervising professors were also directly incorporated into the further development of the app and helped to improve the user experience in a targeted manner.
+The result was a product that was not only technically well implemented, but also based on real user feedback - practical, comprehensible and honest. 💡📱
 
