@@ -4,9 +4,9 @@ Here you’ll find an overview of the project launch, team structure, and role d
 
 # **Team Overview**
 
-| Amelie Düßel        | Business Administration     | Finance, Design, Wiki,                      | 15751422
+| Amelie Düßel        | Business Administration     | Finance, Marketing, Design, Wiki            | 15751422
 
-| Sandra Michalowski  | Business Administration,    | Marketing, Analyst, Finance, Persona        | 05071422
+| Sandra Michalowski  | Business Administration     | Marketing, Analyst, Finance, Persona        | 05071422
 
 | Lam Ngyuen          | Industrial Engineering      | Camping Consultant, Engineer, Figma         | 23555320
 
