@@ -2,8 +2,6 @@
 
 To better understand our two main user groups and design a solution that fits their needs, we developed two representative personas for CampConnect. These personas help us visualize the typical experiences, expectations, and frustrations of our users and guided the development of our platform’s core features.
 
-[Personas.pdf](https://github.com/user-attachments/files/20994671/Personas.pdf)
-
 ### **Persona 1 - Lena Schneider (Camper)**    
 Lena is a 24-year-old student living near Munich. She travels frequently with her self-converted camper van and enjoys spontaneous trips into nature. Lena looks for affordable, legal, and safe campsites — but struggles with outdated booking processes, scattered information, and the time-consuming search for availability.
 
@@ -14,6 +12,9 @@ Harald is 53 and runs a small, family-owned campsite in the Chiemgau region with
 
 He needs a way to digitally present his campsite and automate booking processes,
 but currently relies on outdated methods like phone or email and struggles with manual coordination.
+
+[Personas.pdf](https://github.com/user-attachments/files/20994714/Personas.pdf)
+
 
 ## Specific target group
 
