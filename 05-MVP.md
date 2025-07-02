@@ -100,8 +100,10 @@ However, advanced community functions such as photo uploads, responses to review
 Reason: More complex database logic and additional links would have been necessary to implement these features. In the current development phase, this would have led to instability and potential errors in the app, especially after the test phase had been completed.
 
 
-# Function over façade - an honest development approach
+# Function over facade - an honest development approach
 From the outset, the focus was not on sham solutions or half-finished features, but on integrating only functions that work reliably and stably. The aim was to develop an app that offers users a genuine, well thought-out experience - instead of dazzling them with unfinished prototypes.
 Feedback was sought repeatedly throughout the development process - especially from the team, friends and fellow students. The comments and recommendations of the supervising professors were also directly incorporated into the further development of the app and helped to improve the user experience in a targeted manner.
-The result was a product that was not only technically well implemented, but also based on real user feedback - practical, comprehensible and honest. 💡📱
+The result was a product that was not only technically well implemented, but also based on real user feedback - practical, comprehensible and honest. 
 
+# Note
+The trial version with all premium features has expired, which may cause certain elements to be buggy or no longer function properly. This also affects my API integration with Google Maps.
