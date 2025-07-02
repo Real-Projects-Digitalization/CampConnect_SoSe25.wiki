@@ -74,6 +74,7 @@ The Value Proposition Canvas illustrates how CampConnect addresses the specific 
 
 ## Feedback from Campsite Operators
 This document summarizes the feedback we received from campsite operators during our project. It shows the current challenges with digital booking in the camping industry and highlights which features are important to operators. The feedback helped us to better understand the market and to improve our business idea.
+
 [Feedback from Campsite Operators](https://github.com/user-attachments/files/21017422/Feedback.from.Campsite.Operators.pdf)
 
 
