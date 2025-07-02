@@ -4,15 +4,15 @@ Here you’ll find an overview of the project launch, team structure, and role d
 
 # **Team Overview**
 
-| Amelie Düßel        | Business Administration     | Finance, Marketing, Design, Wiki            | 15751422
+| Amelie Düßel        | Business Administration     | Finance, Marketing, Design, Wiki                 | 15751422
 
-| Sandra Michalowski  | Business Administration     | Marketing, Analyst, Finance, Persona        | 05071422
+| Sandra Michalowski  | Business Administration     | Marketing, Analyst, Finance, Persona             | 05071422
 
-| Lam Ngyuen          | Industrial Engineering      | Camping Consultant, Engineer, Figma         | 23555320
+| Lam Ngyuen          | Industrial Engineering      | Camping Consultant, MVP Contributor              | 23555320
 
-| Marvin Schilcher    | Business Informatics        | Sales, Figma                                | 33087622
+| Marvin Schilcher    | Business Informatics        | Prototype Designer & Developer, MVP Contributor  | 33087622
 
-| Maximilian Krebs    | Industrial Engineering      | CEO; Software Engineer, Figma, Persona           | 04605822
+| Maximilian Krebs    | Industrial Engineering      | CEO; MVP Contributor, Persona                    | 04605822
 
 
 ## **Team Canvas**
@@ -20,3 +20,6 @@ Here you’ll find an overview of the project launch, team structure, and role d
 The following Team Canvas outlines our team structure, shared goals, values, strengths, and areas for development to ensure effective collaboration throughout the CampConnect project.
 
 [Team.Canvas.1.0 (1).pdf](https://github.com/user-attachments/files/20230164/Team.Canvas.1.0.1.pdf)
+
+## Note:
+All team members contributed equally to the development of this project. Many decisions were made collaboratively and across team roles, reflecting a strong focus on shared responsibility and open communication throughout the process.
