@@ -7,7 +7,6 @@ https://github.com/user-attachments/assets/a15dedf8-1fef-4b6c-9937-546c70fa9e71
 
 
 
-
 # Guide and test scenario for the CampConnect App
 Here are the login details for the test:
 
@@ -107,3 +106,5 @@ The result was a product that was not only technically well implemented, but als
 
 # Note
 The trial version with all premium features has expired, which may cause certain elements to be buggy or no longer function properly. This also affects my API integration with Google Maps.
+
+![Screenshot 2025-06-17 000923](https://github.com/user-attachments/assets/600cf79f-cf17-4199-971b-1a4949e05b19)
