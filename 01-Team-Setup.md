@@ -14,12 +14,11 @@ Here you’ll find an overview of the project launch, team structure, and role d
 
 | Maximilian Krebs    | Industrial Engineering      | CEO; MVP Contributor, Persona                    | 04605822
 
+Note:
+All team members contributed equally to the development of this project. Many decisions were made collaboratively and across team roles, reflecting a strong focus on shared responsibility and open communication throughout the process.
 
 ## **Team Canvas**
 
 The following Team Canvas outlines our team structure, shared goals, values, strengths, and areas for development to ensure effective collaboration throughout the CampConnect project.
 
 [Team.Canvas.1.0 (1).pdf](https://github.com/user-attachments/files/20230164/Team.Canvas.1.0.1.pdf)
-
-## Note:
-All team members contributed equally to the development of this project. Many decisions were made collaboratively and across team roles, reflecting a strong focus on shared responsibility and open communication throughout the process.
