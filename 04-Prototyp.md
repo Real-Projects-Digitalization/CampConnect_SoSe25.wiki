@@ -26,3 +26,4 @@ Once a user selects a pitch, they can proceed with the booking in just a few ste
 The Account area offers access to all personal settings and user information. Here, users can update their profile, view booking history, and manage preferences. This section ensures that important user data is always just a few taps away.
 
 # Links to Figma
+https://www.figma.com/design/AhB68vbzfrbTeIKj2sQmMI/CampConnect?node-id=23-6894&t=B1VhbZrHfzyBGop4-1 
