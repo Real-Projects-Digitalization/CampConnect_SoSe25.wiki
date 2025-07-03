@@ -99,7 +99,7 @@ However, advanced community functions such as photo uploads, responses to review
 Reason: More complex database logic and additional links would have been necessary to implement these features. In the current development phase, this would have led to instability and potential errors in the app, especially after the test phase had been completed.
 
 # Continuous Feedback & Validation
-From the very beginning of development, we continuously gathered feedback to refine and validate our app. Input came from our team, fellow students, friends, and especially our supervising professors — whose suggestions were directly implemented into the app to improve usability and overall flow.
+From the very beginning of development, we continuously gathered feedback to refine and validate our app. Input came from our target group, whose suggestions were directly implemented into the app to improve usability and overall flow.
 Thanks to this iterative process, we didn’t just create a technically functioning product — we built an app shaped by real user voices. Every major improvement was grounded in practical insights and tested through real interactions.
 
 ## Key Feedback Highlights
