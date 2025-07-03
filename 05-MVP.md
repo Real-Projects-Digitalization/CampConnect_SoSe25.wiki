@@ -117,11 +117,11 @@ We collected valuable user feedback during development. The most relevant points
  Selecting dates or applying filters sometimes lacked immediate feedback, making it hard for users to know whether their action had worked.
 ## Implementation of Feedback
 All this feedback was carefully reviewed and gradually integrated into the app:
-•	The map view now features improved filtering options, allowing for a smoother discovery experience. The previously included search bar was removed, as it no longer functioned reliably and failed to return results.
-•	The homepage was redesigned with a clearer layout and improved visual hierarchy to make navigation more intuitive.
-•	Pitch types are now clearly differentiated, and icons across the app have been visually aligned for better consistency.
-•	The “Discover” view was rebuilt to be more stable, with a cleaner layout and better-organized feature categories.
-•	A date selection was added to the booking process. While we weren't entirely satisfied with its implementation, it was the most feasible solution that allowed for logical integration within the current structure.
+•	* The map view now features improved filtering options, allowing for a smoother discovery experience. The previously included search bar was removed, as it no longer functioned reliably and failed to return results.
+* •	The homepage was redesigned with a clearer layout and improved visual hierarchy to make navigation more intuitive.
+* •	Pitch types are now clearly differentiated, and icons across the app have been visually aligned for better consistency.
+* •	The “Discover” view was rebuilt to be more stable, with a cleaner layout and better-organized feature categories.
+* •	A date selection was added to the booking process. While we weren't entirely satisfied with its implementation, it was the most feasible solution that allowed for logical integration within the current structure.
 
 Thanks to this ongoing loop of feedback and adjustment, the current version of the app offers a significantly improved user experience.
 
