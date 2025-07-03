@@ -91,6 +91,10 @@ solution?
 ### Interviews with the operators
 [Interviews.Operator.pdf](https://github.com/user-attachments/files/21032883/Interviews.Campingplatzbetreiber.1.pdf)
 
+This document contains structured interviews conducted using a predefined questionnaire.
+They provided initial insights into the needs and expectations of campsite operators.
+As the project progressed, we also conducted additional open-ended, app-specific interviews to gather more detailed feedback.
+The results of these interviews can be found in the next chapter.
 
 ## AI-supported opinion poll
 
