@@ -41,8 +41,7 @@ The interviews were carried out by us, a team of students, and included a total 
 
 
 ### Interviews with users
-[Interviews Camper.docx](https://github.com/user-attachments/files/20106494/Interviews.Camper.docx)
-
+[Interviews.Camper.pdf](https://github.com/user-attachments/files/21032871/Interviews.Camper.2.pdf)
 
 ## Questionnaire for the operators
 **1. Zur Person**
@@ -89,8 +88,7 @@ Lösung mitzuwirken?
 * Haben Sie weitere Anregungen, Wünsche oder Erfahrungen, die Sie mit uns teilen möchten?
 
 ### Interviews with the operators
-[Interviews Campingplatzbetreiber.docx](https://github.com/user-attachments/files/20106503/Interviews.Campingplatzbetreiber.docx)
-
+[Interviews.Campingplatzbetreiber.pdf](https://github.com/user-attachments/files/21032883/Interviews.Campingplatzbetreiber.1.pdf)
 
 
 ## AI-supported opinion poll
@@ -100,6 +98,6 @@ We simulated typical perspectives of both campers and campground operators, and 
 
 You can find the full summary of results here: 
 
-[meinungsbild_camping_app.docx](https://github.com/user-attachments/files/20230563/meinungsbild_camping_app.docx)
+[Meinungsbild.pdf](https://github.com/user-attachments/files/21032905/meinungsbild_camping_app.4.pdf)
 
 
