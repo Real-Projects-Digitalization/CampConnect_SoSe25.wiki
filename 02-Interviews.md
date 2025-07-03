@@ -59,11 +59,11 @@ The interviews were carried out by us, a team of students, and included a total 
 * What is going well, what is going badly?
 * (How do you deal with cancellations?)
 
-**4. communication with guests**
+**4. Communication with guests**
 * How do you communicate with your guests before, during and after their stay?
 * Are there frequent queries or misunderstandings?
 
-**5. guest information before arrival**
+**5. Guest information before arrival**
 * What information do you need from your guests before they arrive?
 * How do you currently obtain this information?
 
