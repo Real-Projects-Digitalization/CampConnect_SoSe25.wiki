@@ -18,7 +18,13 @@ but currently relies on outdated methods like phone or email and struggles with 
 
 ## Specific target group
 
-![Alterstruktur Campin](https://github.com/user-attachments/assets/e407b8b2-9634-4c4f-8065-10eb47aaace2)
+Age-based target group analysis
+The chart shows that people aged 20–39 are significantly overrepresented among camping travelers compared to the general population.
+This confirms our focus on a digitally affine target group of 20–40-year-olds, who are most likely to book trips via mobile platforms and adopt new digital solutions like CampConnect.
+
+![Alterstruktur Camping](https://github.com/user-attachments/assets/e407b8b2-9634-4c4f-8065-10eb47aaace2)
+
+
 
 ## Value Proposition Canvas
 CampConnect connects two key user groups: campers (aged 20-40) and campsite providers. The Value Proposition Canvas helps to clearly match each group’s needs with the specific value our product delivers. Below, we explain how CampConnect addresses both sides of the platform: the Customer Segments and the corresponding Value Proposition.
