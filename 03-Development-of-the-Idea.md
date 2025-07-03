@@ -24,7 +24,7 @@ This confirms our focus on a digitally affine target group of 20–40-year-olds,
 
 ![Alterstruktur Camping](https://github.com/user-attachments/assets/e407b8b2-9634-4c4f-8065-10eb47aaace2)
 
-
+https://de.statista.com/statistik/daten/studie/748314/umfrage/camping-urlauber-in-deutschland-nach-alter/
 
 ## Value Proposition Canvas
 CampConnect connects two key user groups: campers (aged 20-40) and campsite providers. The Value Proposition Canvas helps to clearly match each group’s needs with the specific value our product delivers. Below, we explain how CampConnect addresses both sides of the platform: the Customer Segments and the corresponding Value Proposition.
