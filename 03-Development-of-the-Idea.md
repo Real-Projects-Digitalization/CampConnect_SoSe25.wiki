@@ -94,7 +94,7 @@ Overall, the competitive landscape is fragmented. While some platforms provide h
 
 **CampConnect** fills this gap by combining the strengths of these platforms — such as reliable listings, mobile usability, and diverse site types — while solving their key shortcomings. With real-time availability, seamless in-app booking, comprehensive filters, and a backend tailored to campsite providers’ workflows, CampConnect offers an all-in-one solution that is designed for both spontaneous travelers and professional hosts. This positions CampConnect as a modern, efficient, and user-first alternative in a still largely analog market.
 
-[Vergleich_Campingplattformen.pdf](https://github.com/user-attachments/files/21042329/Vergleich_Campingplattformen.pdf)
+[Competition_analysis.pdf](https://github.com/user-attachments/files/21042329/Vergleich_Campingplattformen.pdf)
 
 
 
