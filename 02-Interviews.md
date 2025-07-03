@@ -93,8 +93,8 @@ solution?
 
 This document contains structured interviews conducted using a predefined questionnaire.
 They provided initial insights into the needs and expectations of campsite operators.
-As the project progressed, we also conducted additional open-ended, app-specific interviews to gather more detailed feedback.
-The results of these interviews can be found in the next chapter.
+As the project progressed, we also collected additional open-ended, app-specific feedback to gain more detailed insights.
+The results of this feedback can be found in the next chapter.
 
 ## AI-supported opinion poll
 
