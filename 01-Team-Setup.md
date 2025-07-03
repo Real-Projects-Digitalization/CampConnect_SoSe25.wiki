@@ -21,4 +21,4 @@ All team members contributed equally to the development of this project. Many de
 
 The following Team Canvas outlines our team structure, shared goals, values, strengths, and areas for development to ensure effective collaboration throughout the CampConnect project.
 
-[Team.Canvas.1.0 (1).pdf](https://github.com/user-attachments/files/20230164/Team.Canvas.1.0.1.pdf)
+[Team.Canvas.pdf](https://github.com/user-attachments/files/20230164/Team.Canvas.1.0.1.pdf)
