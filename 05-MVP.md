@@ -14,7 +14,7 @@ User: [CampConnect@mail.com]
 
 Password: Camping!
 
-## Home (Startseite)
+## Home
 After logging in, you will find yourself on the homepage. Here you will find a quick filter with which you can search for the name of a campsite, a maximum price or a city name.
 There are currently 7 campsites available in the app:
 1.	Campingplatz Alpenblick
