@@ -4,15 +4,15 @@ Here you’ll find an overview of the project launch, team structure, and role d
 
 # **Team Overview**
 
-`| Amelie Düßel        | Business Administration     | Finance, Marketing, Design, Wiki                          | 15751422`
+`| Amelie Düßel        | Business Administration     | Finance, Marketing, Design, Wiki                        |15751422`
 
-`| Sandra Michalowski  | Business Administration     | Marketing, Analyst, Finance, Persona                      | 05071422`
+`| Sandra Michalowski  | Business Administration     | Marketing, Analyst, Finance, Persona                    |05071422`
 
-`| Lam Ngyuen          | Industrial Engineering      | Competitiv Analyst, MVP Contributor                       | 23555320`
+`| Lam Ngyuen          | Industrial Engineering      | Competitiv Analyst, MVP Contributor                     |23555320`
 
-`| Marvin Schilcher    | Business Informatics        | Prototype Designer & Developer, MVP Contributor, Persona  | 33087622`
+`| Marvin Schilcher    | Business Informatics        | Prototype Designer & Developer, MVP Contributor, Persona|33087622`
 
-`| Maximilian Krebs    | Industrial Engineering      | MVP Contributor, Persona                                  | 04605822`
+`| Maximilian Krebs    | Industrial Engineering      | MVP Contributor, Feedback from Campsite Operators       |04605822`
 
 Note:
 All team members contributed equally to the development of this project. Many decisions were made collaboratively and across team roles, reflecting a strong focus on shared responsibility and open communication throughout the process.
