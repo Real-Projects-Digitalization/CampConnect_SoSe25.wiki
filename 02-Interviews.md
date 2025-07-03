@@ -99,7 +99,6 @@ We simulated typical perspectives of both campers and campground operators, and 
 
 You can find the full summary of results here: 
 
-[Opinion poll.pdf](https://github.com/user-attachments/files/21035665/meinungsbild_camping_app.4.pdf)
-
+[Opinion poll.pdf](https://github.com/user-attachments/files/21035681/meinungsbild_camping_app.4.1.pdf)
 
 
