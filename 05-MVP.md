@@ -98,10 +98,37 @@ However, advanced community functions such as photo uploads, responses to review
 
 Reason: More complex database logic and additional links would have been necessary to implement these features. In the current development phase, this would have led to instability and potential errors in the app, especially after the test phase had been completed.
 
+# Continuous Feedback & Validation
+From the very beginning of development, we continuously gathered feedback to refine and validate our app. Input came from our team, fellow students, friends, and especially our supervising professors — whose suggestions were directly implemented into the app to improve usability and overall flow.
+Thanks to this iterative process, we didn’t just create a technically functioning product — we built an app shaped by real user voices. Every major improvement was grounded in practical insights and tested through real interactions.
 
-# Function over facade - an honest development approach
+## Key Feedback Highlights
+We gathered feedback through informal user testing, direct observations, and discussions. Here are the most common points mentioned:
+We collected valuable user feedback during development. The most relevant points were:
+* Filter Options on Map:
+ Users expressed the desire for more filtering options directly on the map, to quickly narrow down campsites based on preferences like location or available features.
+* Glitches in "Discover" View:
+ The early “Discover” screen felt unstable and awkward in layout. Users noted that the display looked broken or inconsistent, especially on smaller screens.
+* Unclear Home Overview:
+ The homepage didn't provide a clear overview at first glance. Some users were unsure where to start or what actions were available, leading to confusion during initial interaction.
+* Different Pitch Types Missing:
+ Users wanted more differentiation between site types — e.g., whether a listing referred to a tent pitch, campervan spot, or premium glamping area.
+* Navigation Feedback:
+ Selecting dates or applying filters sometimes lacked immediate feedback, making it hard for users to know whether their action had worked.
+## Implementation of Feedback
+All this feedback was carefully reviewed and gradually integrated into the app:
+•	The map view now features improved filtering options, allowing for a smoother discovery experience. The previously included search bar was removed, as it no longer functioned reliably and failed to return results.
+•	The homepage was redesigned with a clearer layout and improved visual hierarchy to make navigation more intuitive.
+•	Pitch types are now clearly differentiated, and icons across the app have been visually aligned for better consistency.
+•	The “Discover” view was rebuilt to be more stable, with a cleaner layout and better-organized feature categories.
+•	A date selection was added to the booking process. While we weren't entirely satisfied with its implementation, it was the most feasible solution that allowed for logical integration within the current structure.
+
+Thanks to this ongoing loop of feedback and adjustment, the current version of the app offers a significantly improved user experience.
+
+
+## Function over facade
 From the outset, the focus was not on sham solutions or half-finished features, but on integrating only functions that work reliably and stably. The aim was to develop an app that offers users a genuine, well thought-out experience - instead of dazzling them with unfinished prototypes.
-Feedback was sought repeatedly throughout the development process - especially from the team, friends and fellow students. The comments and recommendations of the supervising professors were also directly incorporated into the further development of the app and helped to improve the user experience in a targeted manner.
+
 The result was a product that was not only technically well implemented, but also based on real user feedback - practical, comprehensible and honest. 
 
 # Note
