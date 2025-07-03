@@ -26,4 +26,31 @@ Once a user selects a pitch, they can proceed with the booking in just a few ste
 The Account area offers access to all personal settings and user information. Here, users can update their profile, view booking history, and manage preferences. This section ensures that important user data is always just a few taps away.
 
 # Links to Figma
-https://www.figma.com/design/AhB68vbzfrbTeIKj2sQmMI/CampConnect?node-id=23-6894&t=B1VhbZrHfzyBGop4-1 
+https://www.figma.com/design/AhB68vbzfrbTeIKj2sQmMI/CampConnect?node-id=23-6894&t=B1VhbZrHfzyBGop4-1
+
+# Kostenlose Buchungssystem
+
+Warum wir ein kostenloses Buchungssystem in unsere Camping-App integrieren
+
+Unsere Vision mit der Camping-App ist es, sowohl Campern als auch Campingplatzbetreiber:innen das Leben einfacher zu machen. Deshalb bieten wir ein kostenloses, von uns entwickeltes Buchungssystem direkt in der App an – einfach, intuitiv und ohne zusätzliche Kosten.
+
+1. Einfache Lösung für kleine Plätze – ohne Hürde
+
+Gerade kleinere Campingplätze arbeiten noch häufig mit Excel-Tabellen, Telefonaten oder sogar handschriftlichen Buchungsblöcken. Unser kostenloses System ersetzt genau das – ohne Umstellungskosten, ohne komplizierte Schulung. Es spart Zeit, reduziert Fehlerquellen und bringt Ordnung in den Buchungsalltag. So profitieren auch kleine Betriebe sofort von unserer App – ohne etwas zahlen zu müssen.
+
+2. Komfort für Platzbetreiber – und für Camper
+
+Das integrierte Buchungssystem bringt nicht nur den Betreibern Vorteile. Auch die Camper:innen erleben durchgängigen Komfort: Verfügbarkeiten in Echtzeit, einfache Buchung per App und transparente Kommunikation. Das steigert die Nutzerzufriedenheit – auf beiden Seiten.
+
+3. Schnittstellen für bestehende Systeme (API)
+
+Wir wissen: Viele größere Campingplätze nutzen bereits professionelle Buchungssysteme. Deshalb entwickeln wir unser System mit offenen Schnittstellen (API), um auch mit bestehenden Systemen zusammenarbeiten zu können. So ist niemand gezwungen, umzusteigen – aber alle profitieren von der Integration in unsere App.
+
+4. Strategischer Vorteil & Zukunftsperspektive
+
+Indem wir ein eigenes System anbieten, das sich flexibel erweitern oder sogar mit stärkeren Lösungen verknüpfen lässt, stärken wir unsere Unabhängigkeit und positionieren uns am Markt. In ein paar Jahren ist es denkbar, dass wir Partnerschaften mit etablierten Buchungssystemen eingehen oder eine stärkere Lösung zukaufen. Aber schon heute sorgen wir dafür, dass möglichst viele Plätze mit an Bord sind – weil wir ihnen sofort einen echten Mehrwert bieten.
+
+Unser Ziel: Eine App, die allen etwas bringt
+
+Wir setzen auf Fairness, Offenheit und Zusammenarbeit. Unser kostenloses Buchungssystem ist ein Werkzeug, um die Digitalisierung in der Campingbranche voranzubringen – ohne Hürden, aber mit Perspektive.
+ 
