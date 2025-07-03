@@ -135,4 +135,5 @@ The result was a product that was not only technically well implemented, but als
 The trial version with all premium features has expired, which may cause certain elements to be buggy or no longer function properly. This also affects my API integration with Google Maps.
 
 ![image](https://github.com/user-attachments/assets/dee4ea4b-c433-46b2-a6f7-365ceb7c1c4b)
-https://marvins-team-35.adalo.com/campconnect
+
+Link: https://marvins-team-35.adalo.com/campconnect
